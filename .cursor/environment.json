@@ -1,0 +1,10 @@
+{
+  "name": "Athlink (React Native)",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "Metro bundler",
+      "command": "npm start"
+    }
+  ]
+}
